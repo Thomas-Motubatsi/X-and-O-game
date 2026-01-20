@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic-Tac-Toe (Human vs Computer)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tic‑Tac‑Toe</h1>
+
+    <section class="controls">
+      <div class="choose">
+        <span>Choose your side:</span>
+        <button id="chooseX" class="choice">X</button>
+        <button id="chooseO" class="choice">O</button>
+      </div>
+      <div class="status" id="status">Pick X or O to start</div>
+      <button id="restart" class="restart">Restart</button>
+    </section>
+
+    <section class="board" id="board" aria-label="Tic Tac Toe board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </section>
+
+    <footer class="notes">
+      <p>Computer plays optimally. X always goes first.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
